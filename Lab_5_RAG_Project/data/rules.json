@@ -1,0 +1,41 @@
+[
+  {
+    "id": "only_current_version",
+    "enabled": true,
+    "description": "ЕСЛИ version=old ТО исключить чанк из retrieval",
+    "when": {
+      "field": "version",
+      "op": "eq",
+      "value": "old"
+    },
+    "then": {
+      "action": "exclude_from_retrieval"
+    }
+  },
+  {
+    "id": "public_only_for_user",
+    "enabled": true,
+    "description": "ЕСЛИ роль=пользователь ТО только документы access=public",
+    "when": {
+      "field": "role",
+      "op": "eq",
+      "value": "user"
+    },
+    "then": {
+      "action": "public_only_for_user"
+    }
+  },
+  {
+    "id": "empty_retrieval_fallback",
+    "enabled": true,
+    "description": "ЕСЛИ retrieval пустой ТО ответить «Данных недостаточно»",
+    "when": {
+      "field": "retrieval_empty",
+      "op": "eq",
+      "value": true
+    },
+    "then": {
+      "action": "insufficient_data"
+    }
+  }
+]

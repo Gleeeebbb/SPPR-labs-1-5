@@ -1,0 +1,5 @@
+{"appid": "2P8682WUXR", 
+"base_url": "https://api.wolframalpha.com/v2/query", 
+"timeout_sec": 20, 
+"output_dir": "output"
+}

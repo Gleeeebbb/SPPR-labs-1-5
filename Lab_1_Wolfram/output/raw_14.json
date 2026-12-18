@@ -1,0 +1,717 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 14,
+  "datatypes": "City,USCensus,AdministrativeDivision,Country,OpenStreetMap,Weather",
+  "parsetiming": 0.184,
+  "parsetimedout": false,
+  "id": "EINXnp5dIhU=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIJ4ekHBOzEkuzUksSQ1ILCpOTXDOzytJzStJgAsjWC6JJYlpzCB9bEDCNa8ks6QymB1kRH5pXklRZTAnkO1YWlxSlJiTmZjGALPPJ7O4BKKPA0gEFOUXpBYBdfIjdMLFuMEOKsgsScxxBpqOagYAITA2Jw==",
+  "kernelId": "75",
+  "processId": 155658,
+  "version": "2.6",
+  "inputstring": "capital of Australia",
+  "sbsallowed": false,
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CityDataSourceInformationNotes.html",
+      "text": "City data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/USCensusDataSourceInformationNotes.html",
+      "text": "U s census data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/AdministrativeDivisionDataSourceInformationNotes.html",
+      "text": "Administrative division data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CountryDataSourceInformationNotes.html",
+      "text": "Country data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/OpenStreetMapSourceInformationNotes.html",
+      "text": "Open street map"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/WeatherDataSourceInformationNotes.html",
+      "text": "Weather data"
+    }
+  ],
+  "parentId": "a64700a3-d783-40de-b83d-693306adcdb9",
+  "requestId": "a64700a3-d783-40de-b83d-693306adcdb9",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jqr8seioe.gif",
+            "alt": "Australia | capital city",
+            "title": "Australia | capital city",
+            "width": 193,
+            "height": 33,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Australia | capital city"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jqxubiwfk.gif",
+            "alt": "Canberra, Australian Capital Territory, Australia",
+            "title": "Canberra, Australian Capital Territory, Australia",
+            "width": 318,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Canberra, Australian Capital Territory, Australia"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Result",
+      "position": 10,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Population",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData",
+            "USCensusData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jr7hns388.gif",
+            "alt": "city population | 452670 people (country rank: 7th) (2021 estimate)",
+            "title": "city population | 452670 people (country rank: 7th) (2021 estimate)",
+            "width": 434,
+            "height": 37,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "city population | 452670 people (country rank: 7th) (2021 estimate)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Population:CityData",
+      "position": 100,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show history",
+          "input": "Population:CityData__Show history"
+        }
+      ]
+    },
+    {
+      "title": "Location",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "AdministrativeDivisionData",
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jr7sa8sk7.gif",
+            "alt": "Australian Capital Territory, Australia",
+            "title": "Australian Capital Territory, Australia",
+            "width": 250,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Australian Capital Territory, Australia"
+        },
+        {
+          "title": "",
+          "subpodindex": 2,
+          "microsources": [
+            "AdministrativeDivisionData",
+            "CityData",
+            "CountryData"
+          ],
+          "datasources": [
+            "CIAFactbook"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jrf8fji5n.gif",
+            "alt": "Location",
+            "title": "",
+            "width": 330,
+            "height": 282,
+            "type": "CountryMap",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "",
+          "infos": {
+            "links": {
+              "url": "http://maps.google.com?ie=UTF8&z=12&t=k&ll=-35.31%2C149.13&q=35.31%20S%2C%20149.13%20E",
+              "text": "Satellite image"
+            }
+          }
+        }
+      ],
+      "numsubpods": 2,
+      "error": false,
+      "scanner": "Data",
+      "id": "Location:CityData",
+      "position": 200,
+      "expressiontypes": [
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        }
+      ],
+      "states": [
+        {
+          "name": "World map",
+          "input": "Location:CityData__World map"
+        },
+        {
+          "name": "Show coordinates",
+          "input": "Location:CityData__Show coordinates"
+        }
+      ]
+    },
+    {
+      "title": "Local map",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData",
+            "OpenStreetMap"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jrs5geypv.gif",
+            "alt": "Local map",
+            "title": "",
+            "width": 552,
+            "height": 279,
+            "type": "2DMathPlot_2",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": false,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "",
+          "infos": {
+            "links": {
+              "url": "http://maps.google.com?ie=UTF8&z=12&t=k&ll=-35.31%2C149.13&q=35.31%20S%2C%20149.13%20E",
+              "text": "Satellite image"
+            }
+          }
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Map:CityData",
+      "position": 250,
+      "expressiontypes": {
+        "name": "Default"
+      },
+      "states": [
+        {
+          "count": 13,
+          "value": "20 kilometers across",
+          "delimiters": "",
+          "states": [
+            {
+              "name": "9 kilometers across",
+              "input": "Map:CityData__9 kilometers across"
+            },
+            {
+              "name": "20 kilometers across",
+              "input": "Map:CityData__20 kilometers across"
+            },
+            {
+              "name": "30 kilometers across",
+              "input": "Map:CityData__30 kilometers across"
+            },
+            {
+              "name": "70 kilometers across",
+              "input": "Map:CityData__70 kilometers across"
+            },
+            {
+              "name": "140 kilometers across",
+              "input": "Map:CityData__140 kilometers across"
+            },
+            {
+              "name": "280 kilometers across",
+              "input": "Map:CityData__280 kilometers across"
+            },
+            {
+              "name": "550 kilometers across",
+              "input": "Map:CityData__550 kilometers across"
+            },
+            {
+              "name": "1100 kilometers across",
+              "input": "Map:CityData__1100 kilometers across"
+            },
+            {
+              "name": "2200 kilometers across",
+              "input": "Map:CityData__2200 kilometers across"
+            },
+            {
+              "name": "4400 kilometers across",
+              "input": "Map:CityData__4400 kilometers across"
+            },
+            {
+              "name": "8600 kilometers across",
+              "input": "Map:CityData__8600 kilometers across"
+            },
+            {
+              "name": "15000 kilometers across",
+              "input": "Map:CityData__15000 kilometers across"
+            },
+            {
+              "name": "28000 kilometers across",
+              "input": "Map:CityData__28000 kilometers across"
+            }
+          ]
+        },
+        {
+          "name": "Non-metric",
+          "input": "Map:CityData__Non-metric"
+        }
+      ]
+    },
+    {
+      "title": "Administrative regions",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jraqeb84q.gif",
+            "alt": "region | Australian Capital Territory\ncountry | Australia",
+            "title": "region | Australian Capital Territory\ncountry | Australia",
+            "width": 283,
+            "height": 71,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "region | Australian Capital Territory\ncountry | Australia"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "AdministrativeRegions:CityData",
+      "position": 281,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Current local time",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jrgamp0b6.gif",
+            "alt": "5:27 am AEDT | Wednesday, November 11, 2026",
+            "title": "5:27 am AEDT | Wednesday, November 11, 2026",
+            "width": 338,
+            "height": 22,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "5:27 am AEDT | Wednesday, November 11, 2026"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "CurrentTime:CityData",
+      "position": 300,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Current weather",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData",
+            "WeatherData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jrq8ixyte.gif",
+            "alt": "9 °C | relative humidity: 87% | wind: 1 m/s",
+            "title": "9 °C | relative humidity: 87% | wind: 1 m/s",
+            "width": 307,
+            "height": 23,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "9 °C | relative humidity: 87% | wind: 1 m/s"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "WeatherPod:CityData",
+      "position": 350,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show history",
+          "input": "WeatherPod:CityData__Show history"
+        },
+        {
+          "name": "Show non-metric",
+          "input": "WeatherPod:CityData__Show non-metric"
+        }
+      ]
+    },
+    {
+      "title": "Nearby cities",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jryqfh25e.gif",
+            "alt": "Queanbeyan, New South Wales | 9 km (kilometers) east-southeast | 32214 people\nWollongong, New South Wales | 187 km (kilometers) east-northeast | 284169 people\nSydney, New South Wales | 249 km (kilometers) northeast | 4.627 million people\n(straight-line distances between city centers)",
+            "title": "Queanbeyan, New South Wales | 9 km (kilometers) east-southeast | 32214 people\nWollongong, New South Wales | 187 km (kilometers) east-northeast | 284169 people\nSydney, New South Wales | 249 km (kilometers) northeast | 4.627 million people\n(straight-line distances between city centers)",
+            "width": 548,
+            "height": 182,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Queanbeyan, New South Wales | 9 km (kilometers) east-southeast | 32214 people\nWollongong, New South Wales | 187 km (kilometers) east-northeast | 284169 people\nSydney, New South Wales | 249 km (kilometers) northeast | 4.627 million people\n(straight-line distances between city centers)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "CityHierarchyInfo:CityData",
+      "position": 620,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show non-metric",
+          "input": "CityHierarchyInfo:CityData__Show non-metric"
+        },
+        {
+          "name": "More",
+          "input": "CityHierarchyInfo:CityData__More"
+        }
+      ]
+    },
+    {
+      "title": "Nearby airport",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13js4wjptek.gif",
+            "alt": "Canberra International Airport | 6 km (kilometers) east\n(straight-line distances between city center and airport)",
+            "title": "Canberra International Airport | 6 km (kilometers) east\n(straight-line distances between city center and airport)",
+            "width": 398,
+            "height": 62,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Canberra International Airport | 6 km (kilometers) east\n(straight-line distances between city center and airport)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "AirportHierarchyInfo:CityData",
+      "position": 630,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show non-metric",
+          "input": "AirportHierarchyInfo:CityData__Show non-metric"
+        },
+        {
+          "name": "More",
+          "input": "AirportHierarchyInfo:CityData__More"
+        }
+      ]
+    },
+    {
+      "title": "Geographic properties",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jscurxik9.gif",
+            "alt": "elevation | 605 m\narea | 88.839 km^2\npopulation density | 5095 people/km^2",
+            "title": "elevation | 605 m\narea | 88.839 km^2\npopulation density | 5095 people/km^2",
+            "width": 283,
+            "height": 105,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "elevation | 605 m\narea | 88.839 km^2\npopulation density | 5095 people/km^2",
+          "infos": {
+            "units": [
+              {
+                "short": "km^2",
+                "long": "square kilometers"
+              },
+              {
+                "short": "m",
+                "long": "meters"
+              },
+              {
+                "short": "people/km^2",
+                "long": "people per square kilometer"
+              }
+            ]
+          }
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "GeographicProperties:CityData",
+      "position": 801,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show non-metric",
+          "input": "GeographicProperties:CityData__Show non-metric"
+        }
+      ]
+    },
+    {
+      "title": "Nearby features",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jspe79x3l.gif",
+            "alt": "mountain | Bimberi Peak (1912 meters) | 50 km (kilometers) southwest\nwaterfall | Fitzroy Falls (117 meters) | 144 km (kilometers) east-northeast\nwaterfall | Belmore Falls (160 meters) | 155 km (kilometers) east-northeast\n(straight-line distances between city center and feature coordinates)",
+            "title": "mountain | Bimberi Peak (1912 meters) | 50 km (kilometers) southwest\nwaterfall | Fitzroy Falls (117 meters) | 144 km (kilometers) east-northeast\nwaterfall | Belmore Falls (160 meters) | 155 km (kilometers) east-northeast\n(straight-line distances between city center and feature coordinates)",
+            "width": 548,
+            "height": 165,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "mountain | Bimberi Peak (1912 meters) | 50 km (kilometers) southwest\nwaterfall | Fitzroy Falls (117 meters) | 144 km (kilometers) east-northeast\nwaterfall | Belmore Falls (160 meters) | 155 km (kilometers) east-northeast\n(straight-line distances between city center and feature coordinates)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "FeaturesHierarchyInfo:CityData",
+      "position": 820,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show non-metric",
+          "input": "FeaturesHierarchyInfo:CityData__Show non-metric"
+        },
+        {
+          "name": "More",
+          "input": "FeaturesHierarchyInfo:CityData__More"
+        }
+      ]
+    },
+    {
+      "title": "Nearest sea",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jsvwkyymm.gif",
+            "alt": "Tasman Sea (114 km (kilometers) east-southeast) \n(straight-line distance between city center and shore)",
+            "title": "Tasman Sea (114 km (kilometers) east-southeast) \n(straight-line distance between city center and shore)",
+            "width": 331,
+            "height": 46,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Tasman Sea (114 km (kilometers) east-southeast) \n(straight-line distance between city center and shore)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "OceansHierarchyInfo:CityData",
+      "position": 830,
+      "expressiontypes": {
+        "name": "Default"
+      },
+      "states": [
+        {
+          "name": "Show map",
+          "input": "OceansHierarchyInfo:CityData__Show map"
+        },
+        {
+          "name": "Show non-metric",
+          "input": "OceansHierarchyInfo:CityData__Show non-metric"
+        }
+      ]
+    },
+    {
+      "title": "Nickname",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jt0q0lwsu.gif",
+            "alt": "The Bush Capital",
+            "title": "The Bush Capital",
+            "width": 114,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "The Bush Capital"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "BasicInformation:CityData",
+      "position": 910,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "type": "MultiClash",
+      "word": "",
+      "template": "Assuming ${word1} is referring to ${desc1}. Use \"${word2}\" as ${desc2}. Use \"${word3}\" as ${desc3}.",
+      "count": 3,
+      "values": [
+        {
+          "name": "Country",
+          "word": "Australia",
+          "desc": "a country",
+          "input": "%2AMC.~-_%2ACountry-"
+        },
+        {
+          "name": "GeographicRegion",
+          "word": "Australia",
+          "desc": "a continent",
+          "input": "%2AMC.~-_%2AGeographicRegion-"
+        },
+        {
+          "name": "Word",
+          "word": "",
+          "desc": "a word",
+          "input": "%2AMC.~-_%2AWord-"
+        }
+      ]
+    }
+  ],
+  "timing": 3.507,
+  "timedout": "Data",
+  "timedoutpods": "",
+  "recalculate": "https://gateway.wolframalpha.com/calculate/recalc?id=NjphYzFmNzA1Mi0zNjlhLTQxYmUtYTE3YS0zOGQyODY1Mjk0MGI="
+}

@@ -1,0 +1,217 @@
+Запрос №1
+Тип: Математический расчет
+Запрос: integrate x^2 sin^3 x dx
+Ответ:
+Indefinite integral: integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant
+Series expansion of the integral at x = 0: 40/27 + x^6/6 - x^8/16 + O(x^9)
+(Taylor series)
+
+Запрос №2
+Тип: Фактологический запрос
+Запрос: population of Russia 2024
+Ответ:
+Input interpretation: Russia | population | 2024
+Result: 145 million people (2023 projection) (world rank: 9th) (2024 estimate)
+Demographics: population | 145 million people (2023 projection) (world rank: 9th) (2024 estimate)
+population density | 8.84 people/km^2 (people per square kilometer) (world rank: 222nd) (2024 estimate)
+Largest cities: city | population
+Moscow, Central | 13.01 million people
+Saint Petersburg, Admiralteysky | 5.602 million people
+Novosibirsk | 1.634 million people
+Yekaterinburg | 1.344 million people
+Nizhny Novgorod | 1.213 million people
+(2006, 2010, 2015, 2016, 2017, 2018, 2021, 2023, and 2024 estimates)
+Comparisons: ≈ ( 0.019 ≈ 1/54 ) × world population ( 7.795 billion people )
+≈ 0.69 × current population of Brazil ( 209.3 million people )
+≈ 1.4 × current population of Philippines ( 104.9 million people )
+
+Запрос №3
+Тип: Химический расчет
+Запрос: molar mass of H2SO4
+Ответ:
+Input interpretation: sulfuric acid | molar mass
+Result: 98.07 g/mol (grams per mole)
+Unit conversion: 0.09807 kg/mol (kilograms per mole)
+Comparisons as molar mass: ≈ ( 0.14 ≈ 1/7 ) × molar mass of fullerene ( 720.642 g/mol )
+≈ 0.51 × molar mass of caffeine ( 194.191 g/mol )
+≈ 1.7 × molar mass of sodium chloride ( 58.443 g/mol )
+Corresponding quantities: Mass of a molecule m from m = M/N_A:
+ | 1.6 × 10^-22 grams
+ | 1.6 × 10^-25 kg (kilograms)
+ | 98 u (unified atomic mass units)
+ | 98 Da (daltons)
+Relative molecular mass M_r from M_r = M_u/M:
+ | 98
+
+Запрос №4
+Тип: Физический расчет
+Запрос: kinetic energy of 5kg object at 10m/s
+Ответ:
+Input information: kinetic energy | 
+mass | 5 kg (kilograms)
+velocity | 10 m/s (meters per second)
+Result: kinetic energy | 250 J (joules)
+= 0.06944 W h (watt hours)
+= 1.56 × 10^12 GeV (gigaelectronvolts)
+Equation: K = (m v^2)/2 | 
+K | kinetic energy
+m | mass
+v | velocity
+(the energy of an object due to its motion)
+
+Запрос №5
+Тип: Географический запрос
+Запрос: distance between Moscow and Saint Petersburg
+Ответ:
+Input interpretation: distance | from | Moscow, Tsentralniy, Russia
+to | Saint Petersburg, Admiralteyskiy, Russia
+Result: 636.2 km (kilometers)
+Unit conversions: 395.3 miles
+636.2 km (kilometers)
+636161 meters
+6.362 × 10^7 cm (centimeters)
+343.5 nmi (nautical miles)
+Direct travel times: aircraft (885 km/h) | 43 minutes
+sound | 31 minutes
+light in fiber | 3 ms (milliseconds)
+light in vacuum | 2 ms (milliseconds)
+(assuming constant-speed great-circle path)
+
+Запрос №6
+Тип: Финансовый запрос
+Запрос: 100 USD to RUB
+Ответ:
+Input interpretation: convert $100 (US dollars) to Russian rubles
+Result: 8250.07 ₽ (Russian rubles) (09. November 2026)
+Local currency conversion for $100 (US dollars): €89.57 (euros) (06. November 2026)
+Exchange history for $100 (US dollars): 1-year minimum | 7084.76 ₽ (28. May 2026 | 5 months ago)
+1-year maximum | 8729.72 ₽ (02. September 2026 | 2 months ago)
+1-year average | 7891.85 ₽ (annualized volatility: 13%)
+Additional currency conversions for $100 (US dollars): CNY | ￥667.13 (Chinese yuan)
+JPY | ¥15833 (Japanese yen)
+GBP | £74.71 (British pounds)
+CAD | C$140.66 (Canadian dollars)
+MXN | $1870.38 (Mexican pesos)
+GTQ | Q764.09 (Guatemala quetzales)
+CRC | ₡45290.74 (Costa Rican colones)
+HNL | L2687.58 (Honduran lempiras)
+JMD | J$15885.38 (Jamaican dollars)
+XAU | 0.02 oz (gold ounces)
+XAG | 1.87 oz (silver ounces)
+
+Запрос №7
+Тип: Временной запрос
+Запрос: current time in Kazan
+Ответ:
+Input interpretation: current time in Kazan, Kazan', Russia
+Result: 9:26:46 pm MSK | Tuesday, November 10, 2026
+Time offset from CET: +2 hours
+Clocks: Moscow
+
+9:26:46 pm MSK
+Tuesday, November 10 Berlin
+
+7:26:46 pm CET
+Tuesday, November 10
+Time until midnight (MSK): 2 hours 33 minutes 14 seconds
+
+Запрос №8
+Тип: Астрономический запрос
+Запрос: distance to Mars
+Ответ:
+Input interpretation: Mars | distance from Earth
+Current result: 1.352 au (astronomical units)
+Orbital properties: current distance from Earth | 1.352 au
+11.24 light minutes
+average distance from Earth | 1.7 au
+14.1 light minutes
+current distance from Sun | 1.605 au
+13.34 light minutes
+apoapsis | 2.4922873 × 10^8 km
+1.66599116 au
+periapsis | 2.06644545 × 10^8 km
+1.38133346 au
+orbital period | 1.8808476 a
+
+Запрос №9
+Тип: Медицинский расчет
+Запрос: body mass index 180cm 75kg
+Ответ:
+Input information: body mass index | 
+height | 180 cm (centimeters)
+body weight | 75 kg (kilograms)
+Result: body mass index | 23.15
+Equation: BMI = W/H^2 | 
+BMI | body mass index
+H | height
+W | body weight
+(based on Quetelet's formula)
+International weight classification: normal range (18.5-25)
+BMI prime: 0.926
+
+Запрос №10
+Тип: Лингвистический запрос
+Запрос: translate hello to Russian
+Ответ:
+Input interpretation: translate | hello | to Russian
+Results: (noun) привет | приветствие
+Здравствуйте
+
+Запрос №11
+Тип: Математика: решение уравнения
+Запрос: solve x^3 - 6x^2 + 11x - 6 = 0
+Ответ:
+Input interpretation: solve x^3 - 6 x^2 + 11 x - 6 = 0
+Results: x = 1
+x = 2
+x = 3
+Sum of roots: 6
+Product of roots: 6
+
+Запрос №12
+Тип: Дата и календарь
+Запрос: how many days since January 1 2000
+Ответ:
+Input interpretation: days since Saturday, January 1, 2000
+Result: 9810 days
+Time span: 26 years 10 months 9 days
+1401 weeks 3 days
+26.86 years
+
+Запрос №13
+Тип: Химия: свойства элемента
+Запрос: density of gold
+Ответ:
+Input interpretation: gold | mass density
+Result: 19.3 g/cm^3 (grams per cubic centimeter)
+Unit conversions: 19300 kg/m^3 (kilograms per cubic meter)
+19300 g/L (grams per liter)
+0.697 lb/in^3 (pounds per cubic inch)
+Comparisons as mass density: ≈ 0.1 × density of the solar core ( ≈ 200000 kg/m^3 )
+≈ 0.86 × density of iridium ( 22560 kg/m^3 )
+≈ 1.7 × density of lead ( 11.34 g/cm^3 )
+
+Запрос №14
+Тип: География: столица
+Запрос: capital of Australia
+Ответ:
+Input interpretation: Australia | capital city
+Result: Canberra, Australian Capital Territory, Australia
+Population: city population | 452670 people (country rank: 7th) (2021 estimate)
+Location: Australian Capital Territory, Australia
+Administrative regions: region | Australian Capital Territory
+country | Australia
+
+Запрос №15
+Тип: Инженерный расчет
+Запрос: ohm's law 12 volts 4 ohms
+Ответ:
+Input information: Ohm's law | 
+voltage | 12 V (volts)
+electric resistance | 4 Ω (ohms)
+Result: electric current | 3 A (amperes)
+= 0.003 kA (kiloamperes)
+Equation: V = I R | 
+I | electric current
+V | voltage
+R | electric resistance

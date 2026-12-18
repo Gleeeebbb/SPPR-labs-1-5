@@ -1,0 +1,272 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 7,
+  "datatypes": "MedicalTest",
+  "parsetiming": 0.503,
+  "parsetimedout": false,
+  "id": "Q70gBfcE8CI=6:eJydU01PAjEQBUXjQX6EBy/GGL151Y0EghikqNct7IBN2o72A+V/+f902uVzA2aze2hmXvteXjtvz0Y4mNRrtZpt0NJGmU0OQndDS8Ll2EvuoM+NhTRB7UC7dAWvqxYaRQVrEuses3mPW9vRGXxPGkvpR2FdLh26gZfATqhgKGeBvvYQDrLDINTrFAjHVLxy6cH+qxuk2jl2VeYad/LjnT97rp1wc/FDlNzNeRnyixbOXm6ejEjEE1QKNZurEUqbJkQUChwYu8PwW2XD3QqGL8oY7gqJU8PVLrsstk+oobAZJsensG/7NMBcQbaITNwZGl8811xlw+uxE6jzG16XueFC+uHT88iMyke0BERuZyvAQ5qKLbSbMwlgH7/AFNo8aCKA4pe+3OLWn7M3C6hnlANy1+Jjh6by8OsVhn9bxiGjtzLQi3Htg1lm4Q+STjpQ",
+  "kernelId": "84",
+  "processId": 167367,
+  "version": "2.6",
+  "inputstring": "body mass index 180cm 75kg",
+  "sbsallowed": false,
+  "parentId": "fd79911d-15c1-4e81-bca4-6531ef26e09e",
+  "requestId": "fd79911d-15c1-4e81-bca4-6531ef26e09e",
+  "pods": [
+    {
+      "title": "Input information",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jgbninif6.gif",
+            "alt": "body mass index | \nheight | 180 cm (centimeters)\nbody weight | 75 kg (kilograms)",
+            "title": "body mass index | \nheight | 180 cm (centimeters)\nbody weight | 75 kg (kilograms)",
+            "width": 273,
+            "height": 105,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "body mass index | \nheight | 180 cm (centimeters)\nbody weight | 75 kg (kilograms)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jgznfusy7.gif",
+            "alt": "body mass index | 23.15",
+            "title": "body mass index | 23.15",
+            "width": 199,
+            "height": 37,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "body mass index | 23.15"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Result",
+      "position": 2320,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Equation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jh55itpda.gif",
+            "alt": "BMI = W/H^2 | \nBMI | body mass index\nH | height\nW | body weight\n(based on Quetelet's formula)",
+            "title": "BMI = W/H^2 | \nBMI | body mass index\nH | height\nW | body weight\n(based on Quetelet's formula)",
+            "width": 188,
+            "height": 164,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "BMI = W/H^2 | \nBMI | body mass index\nH | height\nW | body weight\n(based on Quetelet's formula)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Equation",
+      "position": 2321,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "International weight classification",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jggqqk442.gif",
+            "alt": "normal range (18.5-25)",
+            "title": "normal range (18.5-25)",
+            "width": 161,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "normal range (18.5-25)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "InternationalWeightClassification",
+      "position": 10300,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "BMI prime",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jgl6ibydg.gif",
+            "alt": "0.926",
+            "title": "0.926",
+            "width": 40,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "0.926"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "BMIPrime",
+      "position": 10301,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "BMI map",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jguns0zzy.gif",
+            "alt": "BMI map",
+            "title": "",
+            "width": 442,
+            "height": 289,
+            "type": "2DMathPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "BMIMap",
+      "position": 10302,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Comparison to USA population",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "MedicalTestData"
+          ],
+          "datasources": [
+            "CDCNationalHealthAndNutritionExaminationSurvey",
+            "CDCAmbulatoryHealthCareData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jifn6v8k9.gif",
+            "alt": " | 95% reference range | percentile rank | z-score | distribution\nheight | (150 to 189) cm (centimeters) | 85.2% | 1.1 | \nweight | (49 to 128) kg (kilograms) | 44.5% | -0.27 | \nbody mass index | (19 to 44) | 22.1% | -0.78 | ",
+            "title": " | 95% reference range | percentile rank | z-score | distribution\nheight | (150 to 189) cm (centimeters) | 85.2% | 1.1 | \nweight | (49 to 128) kg (kilograms) | 44.5% | -0.27 | \nbody mass index | (19 to 44) | 22.1% | -0.78 | ",
+            "width": 490,
+            "height": 317,
+            "type": "Histogram",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " | 95% reference range | percentile rank | z-score | distribution\nheight | (150 to 189) cm (centimeters) | 85.2% | 1.1 | \nweight | (49 to 128) kg (kilograms) | 44.5% | -0.27 | \nbody mass index | (19 to 44) | 22.1% | -0.78 | "
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "ComparisonToUSAPopulation",
+      "position": 10400,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "type": "FormulaSelect",
+      "template": "Assuming ${desc1}. Use ${desc2} instead",
+      "count": 3,
+      "values": [
+        {
+          "name": "BodyMassIndex",
+          "desc": "body mass index",
+          "input": "FSelect_%2A%2ABodyMassIndex--"
+        },
+        {
+          "name": "ABSICalculator",
+          "desc": "A Body Shape Index",
+          "input": "FSelect_%2A%2AABSICalculator--"
+        },
+        {
+          "name": "GrowthChart",
+          "desc": "standard growth curve",
+          "input": "FSelect_%2A%2AGrowthChart--"
+        }
+      ]
+    },
+    {
+      "type": "FormulaVariableInclude",
+      "template": "Also include ${desc1}",
+      "count": 1,
+      "values": {
+        "name": "BodyMassIndex.S",
+        "desc": "gender",
+        "input": "%2AFVarOpt-_%2A%2ABodyMassIndex.S--"
+      }
+    }
+  ],
+  "timing": 3.546,
+  "timedout": "",
+  "timedoutpods": "",
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/MedicalTestDataSourceInformationNotes.html",
+      "text": "Medical test data"
+    }
+  ]
+}

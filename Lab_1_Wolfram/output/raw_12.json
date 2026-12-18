@@ -1,0 +1,154 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 3,
+  "datatypes": "DateDifference",
+  "parsetiming": 0.41300000000000003,
+  "parsetimedout": false,
+  "id": "KYdoE3oDgHY=6:eJyNjr0OwiAUhfEnMT6Gg6txdG3awcH40+peWi8RA9ymXAbe0keyQNS4deDk3AP346waLMWEMWbng+xR3cUsTLtBcq5apzjBmfcW6hwNgaH6G/9cEY4UAnowLdjlsJw5Qs1Jtom+HcPLVPfggXVqntBSahJ6HaQl+VowJgMsiph+LkunoArm6jtI8Wb0bxfHDUnykXREA6nuegzgZiT9v4xJzHPUGk3ldYPK1gX39g2RTXBV",
+  "kernelId": "64",
+  "processId": 138808,
+  "version": "2.6",
+  "inputstring": "how many days since January 1 2000",
+  "sbsallowed": false,
+  "userinfoused": {
+    "name": "TimeZone"
+  },
+  "parentId": "b3241d7c-75ba-46fd-b4ce-9879e272135b",
+  "requestId": "b3241d7c-75ba-46fd-b4ce-9879e272135b",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jn4zhkvjs.gif",
+            "alt": "days since Saturday, January 1, 2000",
+            "title": "days since Saturday, January 1, 2000",
+            "width": 248,
+            "height": 22,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "days since Saturday, January 1, 2000"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "primary": true,
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jn991ku2j.gif",
+            "alt": "9810 days",
+            "title": "9810 days",
+            "width": 69,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "9810 days"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Result",
+      "position": 2,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Time span",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jnflfcp09.gif",
+            "alt": "26 years 10 months 9 days",
+            "title": "26 years 10 months 9 days",
+            "width": 173,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "26 years 10 months 9 days"
+        },
+        {
+          "title": "",
+          "subpodindex": 2,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jnju49na3.gif",
+            "alt": "1401 weeks 3 days",
+            "title": "1401 weeks 3 days",
+            "width": 124,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "1401 weeks 3 days"
+        },
+        {
+          "title": "",
+          "subpodindex": 3,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jno0ea3yk.gif",
+            "alt": "26.86 years",
+            "title": "26.86 years",
+            "width": 78,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "26.86 years"
+        }
+      ],
+      "numsubpods": 3,
+      "error": false,
+      "scanner": "Date",
+      "id": "DifferenceConversions",
+      "position": 11,
+      "primary": true,
+      "expressiontypes": [
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        }
+      ]
+    }
+  ],
+  "timing": 1.377,
+  "timedout": "",
+  "timedoutpods": ""
+}

@@ -1,0 +1,236 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 6,
+  "datatypes": "Solve",
+  "parsetiming": 0.41600000000000004,
+  "parsetimedout": false,
+  "id": "Z7TU0mbY35Q=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIJ4+kHBOzEkuzUksSQ1ILCpOTXDOzytJzStJgAsjWMH5OWWpEI2sQMK1sDQxJ40FZmpATmkxQjIgvzy1qBhkZUUmM5BMY4bJhGTmphZn/geCTDaQBFYtTCgyEC3cIC5E+hdINwNcDcj6oNKc1GBOIAPsypDKgtRgVhgPAFIEPuQ=",
+  "kernelId": "76",
+  "processId": 169795,
+  "version": "2.6",
+  "inputstring": "solve x^3 - 6x^2 + 11x - 6 = 0",
+  "sbsallowed": false,
+  "parentId": "7215863f-e9f6-44de-a15c-c7854dce4396",
+  "requestId": "7215863f-e9f6-44de-a15c-c7854dce4396",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jkxngsuxx.gif",
+            "alt": "solve x^3 - 6 x^2 + 11 x - 6 = 0",
+            "title": "solve x^3 - 6 x^2 + 11 x - 6 = 0",
+            "width": 247,
+            "height": 36,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "solve x^3 - 6 x^2 + 11 x - 6 = 0"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Results",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jlcl3i12u.gif",
+            "alt": "x = 1",
+            "title": "x = 1",
+            "width": 38,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "x = 1"
+        },
+        {
+          "title": "",
+          "subpodindex": 2,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jlgicu1ud.gif",
+            "alt": "x = 2",
+            "title": "x = 2",
+            "width": 38,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "x = 2"
+        },
+        {
+          "title": "",
+          "subpodindex": 3,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jlkhe9k09.gif",
+            "alt": "x = 3",
+            "title": "x = 3",
+            "width": 38,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "x = 3"
+        }
+      ],
+      "numsubpods": 3,
+      "error": false,
+      "scanner": "Solve",
+      "id": "Result",
+      "position": 10,
+      "primary": true,
+      "expressiontypes": [
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        }
+      ]
+    },
+    {
+      "title": "Root plot",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jlrzo6tli.gif",
+            "alt": "Root plot",
+            "title": "",
+            "width": 302,
+            "height": 177,
+            "type": "2DMathPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Solve",
+      "id": "RootPlot",
+      "position": 200,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Number line",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jlrulz6sb.gif",
+            "alt": "Number line",
+            "title": "",
+            "width": 308,
+            "height": 38,
+            "type": "2DMathPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Solve",
+      "id": "NumberLine",
+      "position": 611,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Sum of roots",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jl32cssng.gif",
+            "alt": "6",
+            "title": "6",
+            "width": 11,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "6"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Solve",
+      "id": "SumOfRoots",
+      "position": 3000,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Product of roots",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jl7t91jit.gif",
+            "alt": "6",
+            "title": "6",
+            "width": 11,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "6"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Solve",
+      "id": "ProductOfRoots",
+      "position": 3001,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "timing": 1.75,
+  "timedout": "",
+  "timedoutpods": ""
+}

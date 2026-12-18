@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 5,
+  "datatypes": "City,Country",
+  "parsetiming": 0.40700000000000003,
+  "parsetimedout": false,
+  "id": "Jq0OR4EVZHI=6:eJyNTssKwjAQrA/Em9/g0YMfIfV1qFAbP6Bp3WggZiXZIP17N1ZEikIvw8zsTCbzCgs1SJLEjxn2aM5qGNWCIZWmDkYS5NJ5KFO0BJbKj13uAI8BXCOmnF5rT9LW0PaXfforc79KfiTT9l2LnyiCARHJ1uFNjaI9YdhY0tS8DimT9hBVxsMiJg7oa3x0aRG811Il3/HOWFQn7Ds1YyKktpQDgfNVcJef3r/xJ4B/X90=",
+  "kernelId": "76",
+  "processId": 168327,
+  "version": "2.6",
+  "inputstring": "distance between Moscow and Saint Petersburg",
+  "sbsallowed": false,
+  "userinfoused": {
+    "name": "CountryCode"
+  },
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CityDataSourceInformationNotes.html",
+      "text": "City data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CountryDataSourceInformationNotes.html",
+      "text": "Country data"
+    }
+  ],
+  "parentId": "8009e64c-949e-4457-a414-c05041001c7e",
+  "requestId": "8009e64c-949e-4457-a414-c05041001c7e",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j5q744djj.gif",
+            "alt": "distance | from | Moscow, Tsentralniy, Russia\nto | Saint Petersburg, Admiralteyskiy, Russia",
+            "title": "distance | from | Moscow, Tsentralniy, Russia\nto | Saint Petersburg, Admiralteyskiy, Russia",
+            "width": 445,
+            "height": 71,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "distance | from | Moscow, Tsentralniy, Russia\nto | Saint Petersburg, Admiralteyskiy, Russia"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "primary": true,
+          "subpodindex": 1,
+          "microsources": [
+            "CityData"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j5utwtojh.gif",
+            "alt": "636.2 km (kilometers)",
+            "title": "636.2 km (kilometers)",
+            "width": 146,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "636.2 km (kilometers)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Result",
+      "position": 2,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Unit conversions",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j61p18mf0.gif",
+            "alt": "395.3 miles",
+            "title": "395.3 miles",
+            "width": 78,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "395.3 miles"
+        },
+        {
+          "title": "",
+          "subpodindex": 2,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j67bbstbg.gif",
+            "alt": "636.2 km (kilometers)",
+            "title": "636.2 km (kilometers)",
+            "width": 146,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "636.2 km (kilometers)"
+        },
+        {
+          "title": "",
+          "subpodindex": 3,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j6b304q3i.gif",
+            "alt": "636161 meters",
+            "title": "636161 meters",
+            "width": 102,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "636161 meters"
+        },
+        {
+          "title": "",
+          "subpodindex": 4,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j6exrrw6x.gif",
+            "alt": "6.362 × 10^7 cm (centimeters)",
+            "title": "6.362 × 10^7 cm (centimeters)",
+            "width": 192,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "6.362 × 10^7 cm (centimeters)"
+        },
+        {
+          "title": "",
+          "subpodindex": 5,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j6iwnklv6.gif",
+            "alt": "343.5 nmi (nautical miles)",
+            "title": "343.5 nmi (nautical miles)",
+            "width": 171,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "343.5 nmi (nautical miles)"
+        }
+      ],
+      "numsubpods": 5,
+      "error": false,
+      "scanner": "Traveling",
+      "id": "UnitConversion",
+      "position": 200,
+      "expressiontypes": [
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        },
+        {
+          "name": "Default"
+        }
+      ]
+    },
+    {
+      "title": "Direct travel times",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j6qsng9o8.gif",
+            "alt": "aircraft (885 km/h) | 43 minutes\nsound | 31 minutes\nlight in fiber | 3 ms (milliseconds)\nlight in vacuum | 2 ms (milliseconds)\n(assuming constant-speed great-circle path)",
+            "title": "aircraft (885 km/h) | 43 minutes\nsound | 31 minutes\nlight in fiber | 3 ms (milliseconds)\nlight in vacuum | 2 ms (milliseconds)\n(assuming constant-speed great-circle path)",
+            "width": 284,
+            "height": 160,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "aircraft (885 km/h) | 43 minutes\nsound | 31 minutes\nlight in fiber | 3 ms (milliseconds)\nlight in vacuum | 2 ms (milliseconds)\n(assuming constant-speed great-circle path)",
+          "infos": {
+            "units": {
+              "short": "km/h",
+              "long": "kilometers per hour"
+            }
+          }
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Traveling",
+      "id": "TravelTimes",
+      "position": 300,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "More",
+          "input": "TravelTimes__More"
+        }
+      ]
+    },
+    {
+      "title": "Map",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData",
+            "CountryData"
+          ],
+          "datasources": [
+            "CIAFactbook"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j7633pjxa.gif",
+            "alt": "Map",
+            "title": "",
+            "width": 330,
+            "height": 170,
+            "type": "CountryMap",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Traveling",
+      "id": "Map",
+      "position": 400,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "type": "SubCategory",
+      "word": "Moscow",
+      "template": "Assuming ${desc1}. Use ${desc2} instead",
+      "count": 9,
+      "values": [
+        {
+          "name": "{Moscow, Moscow, Russia}",
+          "desc": "Moscow (Russia)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Moscow.Russia--"
+        },
+        {
+          "name": "{Moscow, Idaho, UnitedStates}",
+          "desc": "Moscow (Idaho, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Idaho.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Pennsylvania, UnitedStates}",
+          "desc": "Moscow (Pennsylvania, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Pennsylvania.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Maine, UnitedStates}",
+          "desc": "Moscow (Maine, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Maine.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Wisconsin, UnitedStates}",
+          "desc": "Moscow (Wisconsin, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Wisconsin.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Tennessee, UnitedStates}",
+          "desc": "Moscow (Tennessee, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Tennessee.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Kansas, UnitedStates}",
+          "desc": "Moscow (Kansas, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Kansas.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Maryland, UnitedStates}",
+          "desc": "Moscow (Maryland, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Maryland.UnitedStates--"
+        },
+        {
+          "name": "{Moscow, Ohio, UnitedStates}",
+          "desc": "Moscow (Ohio, USA)",
+          "input": "%2ADPClash.CityE.Moscow-_%2A%2AMoscow.Ohio.UnitedStates--"
+        }
+      ]
+    },
+    {
+      "type": "SubCategory",
+      "word": "Saint Petersburg",
+      "template": "Assuming ${desc1}. Use ${desc2} instead",
+      "count": 3,
+      "values": [
+        {
+          "name": "{SaintPetersburg, SaintPetersburg, Russia}",
+          "desc": "Saint Petersburg (Russia)",
+          "input": "%2ADPClash.CityE.Saint%20Petersburg-_%2A%2ASaintPetersburg.SaintPetersburg.Russia--"
+        },
+        {
+          "name": "{SaintPetersburg, Florida, UnitedStates}",
+          "desc": "Saint Petersburg (Florida, USA)",
+          "input": "%2ADPClash.CityE.Saint%20Petersburg-_%2A%2ASaintPetersburg.Florida.UnitedStates--"
+        },
+        {
+          "name": "{SaintPetersburg, Pennsylvania, UnitedStates}",
+          "desc": "Saint Petersburg (Pennsylvania, USA)",
+          "input": "%2ADPClash.CityE.Saint%20Petersburg-_%2A%2ASaintPetersburg.Pennsylvania.UnitedStates--"
+        }
+      ]
+    }
+  ],
+  "timing": 2.75,
+  "timedout": "",
+  "timedoutpods": ""
+}

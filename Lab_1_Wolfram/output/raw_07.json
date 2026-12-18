@@ -1,0 +1,225 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 6,
+  "datatypes": "CalendarEvent",
+  "parsetiming": 0.381,
+  "parsetimedout": false,
+  "id": "ChEmgMUHp6U=6:eJyNj8sKwjAQReMT/AyXbsRfKLUgKChNV646bROMxEQ6E0W/3hkEcdnN5c7jXGaWTSztSCmFU5Zd9J0Vg2uWHHybPJA5QY+mzmMgE6j+tcWZ0EFfPLiPC0ayRPEG5Fo7lpTNkJTM3y+wZXdsrqYlPWEoxCeuhsDVWW42veNlZQXFOUsRyNFLyys5m+9AqoND0jM2e3hD0HJzBcThxJWQZUJ0YNU/8AH9TFUa",
+  "kernelId": "68",
+  "processId": 150641,
+  "version": "2.6",
+  "inputstring": "current time in Kazan",
+  "sbsallowed": false,
+  "userinfoused": [
+    {
+      "name": "Country"
+    },
+    {
+      "name": "TimeZone"
+    }
+  ],
+  "parentId": "7ad72a81-e3f7-4c71-b2c0-a48004fe835d",
+  "requestId": "7ad72a81-e3f7-4c71-b2c0-a48004fe835d",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jbr0ufzwx.gif",
+            "alt": "current time in Kazan, Kazan', Russia",
+            "title": "current time in Kazan, Kazan', Russia",
+            "width": 278,
+            "height": 33,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "current time in Kazan, Kazan', Russia"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "primary": true,
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jbw2g3cxv.gif",
+            "alt": "9:26:46 pm MSK | Tuesday, November 10, 2026",
+            "title": "9:26:46 pm MSK | Tuesday, November 10, 2026",
+            "width": 331,
+            "height": 22,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "9:26:46 pm MSK | Tuesday, November 10, 2026"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Result",
+      "position": 2,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Time offset from CET",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jcdjs7qnm.gif",
+            "alt": "+2 hours",
+            "title": "+2 hours",
+            "width": 61,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "+2 hours"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Date",
+      "id": "TimeOffsets",
+      "position": 1201,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Clocks",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jch4sj1tw.gif",
+            "alt": "Moscow\n\n9:26:46 pm MSK\nTuesday, November 10 Berlin\n\n7:26:46 pm CET\nTuesday, November 10",
+            "title": "Moscow\n\n9:26:46 pm MSK\nTuesday, November 10 Berlin\n\n7:26:46 pm CET\nTuesday, November 10",
+            "width": 372,
+            "height": 173,
+            "type": "AnalogClock",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Moscow\n\n9:26:46 pm MSK\nTuesday, November 10 Berlin\n\n7:26:46 pm CET\nTuesday, November 10"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Date",
+      "id": "ClockImages",
+      "position": 1202,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Time until midnight (MSK)",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jc7fd8cnz.gif",
+            "alt": "2 hours 33 minutes 14 seconds",
+            "title": "2 hours 33 minutes 14 seconds",
+            "width": 201,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "2 hours 33 minutes 14 seconds"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Date",
+      "id": "TimeUntilMidnight",
+      "position": 2050,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Current Greenwich mean time",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13jc21kw8os.gif",
+            "alt": "6:26:46 pm GMT | Tuesday, November 10, 2026",
+            "title": "6:26:46 pm GMT | Tuesday, November 10, 2026",
+            "width": 333,
+            "height": 22,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "6:26:46 pm GMT | Tuesday, November 10, 2026"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Date",
+      "id": "CurrentGMTTime",
+      "position": 3000,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "type": "SubCategory",
+      "word": "Kazan",
+      "template": "Assuming ${desc1}. Use ${desc2} instead",
+      "count": 2,
+      "values": [
+        {
+          "name": "{Kazan, Tatarstan, Russia}",
+          "desc": "Kazan (Russia)",
+          "input": "%2ADPClash.CityE.Kazan-_%2A%2AKazan.Tatarstan.Russia--"
+        },
+        {
+          "name": "{Kazan, Ankara, Turkey}",
+          "desc": "Kazan (Turkey)",
+          "input": "%2ADPClash.CityE.Kazan-_%2A%2AKazan.Ankara.Turkey--"
+        }
+      ]
+    }
+  ],
+  "timing": 1.659,
+  "timedout": "",
+  "timedoutpods": ""
+}

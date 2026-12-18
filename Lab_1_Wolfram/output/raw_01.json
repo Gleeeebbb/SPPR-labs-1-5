@@ -1,0 +1,132 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 3,
+  "datatypes": "",
+  "parsetiming": 0.293,
+  "parsetimedout": false,
+  "id": "Mh0nRvJ+K/8=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIB4nkPDMK0lNL0osSYUIsQKJkMzc1GIENyC/PLWoGKS9IhMkiCYDMZgZSARn5kGVgXgQJgDLzRaP",
+  "kernelId": "78",
+  "processId": 171667,
+  "version": "2.6",
+  "inputstring": "integrate x^2 sin^3 x dx",
+  "sbsallowed": false,
+  "parentId": "7f6d66b9-b876-4f72-abd9-0eefe75ea37d",
+  "requestId": "7f6d66b9-b876-4f72-abd9-0eefe75ea37d",
+  "pods": [
+    {
+      "title": "Indefinite integral",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iumg2ip41.gif",
+            "alt": "integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant",
+            "title": "integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant",
+            "width": 541,
+            "height": 81,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "integral x^2 sin^3(x) dx = 1/108 (-81 (x^2 - 2) cos(x) + (9 x^2 - 2) cos(3 x) - 6 x (sin(3 x) - 27 sin(x))) + constant"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Integral",
+      "id": "IndefiniteIntegral",
+      "position": 10,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Plots",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iuy3guj0u.gif",
+            "alt": "Plot",
+            "title": "",
+            "width": 322,
+            "height": 161,
+            "type": "2DMathPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        },
+        {
+          "title": "",
+          "subpodindex": 2,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iuze7cyxb.gif",
+            "alt": "Plot",
+            "title": "",
+            "width": 334,
+            "height": 146,
+            "type": "2DMathPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 2,
+      "error": false,
+      "scanner": "Integral",
+      "id": "Plot",
+      "position": 100.5,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Series expansion of the integral at x = 0",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iumfp6wpw.gif",
+            "alt": "40/27 + x^6/6 - x^8/16 + O(x^9)\n(Taylor series)",
+            "title": "40/27 + x^6/6 - x^8/16 + O(x^9)\n(Taylor series)",
+            "width": 144,
+            "height": 63,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "40/27 + x^6/6 - x^8/16 + O(x^9)\n(Taylor series)",
+          "infos": {
+            "links": {
+              "url": "http://mathworld.wolfram.com/Big-ONotation.html",
+              "text": "Big‐O notation"
+            }
+          }
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Series",
+      "id": "SeriesExpansionOfTheIntegralAtx=0",
+      "position": 1610,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "timing": 3.457,
+  "timedout": "Integral",
+  "timedoutpods": "",
+  "recalculate": "https://gateway.wolframalpha.com/calculate/recalc?id=NWM6MjdmZTMyNGEtNTNjMi00NWJmLWIxYTUtNTIwYjYzY2NlNjYw"
+}

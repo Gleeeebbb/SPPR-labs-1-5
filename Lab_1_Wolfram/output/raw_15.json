@@ -1,0 +1,109 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 3,
+  "datatypes": "Formula",
+  "parsetiming": 0.249,
+  "parsetimedout": false,
+  "id": "D5EUrkzQI1k=6:eJydUk1PwzAMLajADvAjOIwjYj9hqkAgTXw0o+dmW6pFcuKtcUD798TJWKdqh2oXy372e3myc7/AsrnIsszlIbwirJpLriYhFBKWHiSpT9k6VRdoSVmqD3CXvWBrQiJuAutjbdxM/jb5v+hMO0qiXJUelBiFRCD8MLF7nQcFV2+98euQVBK8cl3jhCpTq4Q9DrE/hc1afnlpSdNO3wZK8jIeQv62mtzD8WREIl6gMWjFziwQXF0hkDthtTzban6G1fEQq3y7nlNey7s0arW/cezMW696c3eHk3q7JI02GXwaYnAv/bz1MjKj8lUIjMDxXRmca6Nc+idpj3+oQckH",
+  "kernelId": "70",
+  "processId": 146773,
+  "version": "2.6",
+  "inputstring": "ohm's law 12 volts 4 ohms",
+  "sbsallowed": false,
+  "parentId": "04786a42-92d5-4d42-ac91-d237a8f3b42c",
+  "requestId": "04786a42-92d5-4d42-ac91-d237a8f3b42c",
+  "pods": [
+    {
+      "title": "Input information",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13ju8s1m541.gif",
+            "alt": "Ohm's law | \nvoltage | 12 V (volts)\nelectric resistance | 4 Ω (ohms)",
+            "title": "Ohm's law | \nvoltage | 12 V (volts)\nelectric resistance | 4 Ω (ohms)",
+            "width": 245,
+            "height": 105,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Ohm's law | \nvoltage | 12 V (volts)\nelectric resistance | 4 Ω (ohms)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13juf3mc8jk.gif",
+            "alt": "electric current | 3 A (amperes)\n= 0.003 kA (kiloamperes)",
+            "title": "electric current | 3 A (amperes)\n= 0.003 kA (kiloamperes)",
+            "width": 317,
+            "height": 62,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "electric current | 3 A (amperes)\n= 0.003 kA (kiloamperes)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Result",
+      "position": 2320,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Equation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13juk5i9q2r.gif",
+            "alt": "V = I R | \nI | electric current\nV | voltage\nR | electric resistance",
+            "title": "V = I R | \nI | electric current\nV | voltage\nR | electric resistance",
+            "width": 178,
+            "height": 139,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "V = I R | \nI | electric current\nV | voltage\nR | electric resistance"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Formula",
+      "id": "Equation",
+      "position": 2321,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    }
+  ],
+  "timing": 0.946,
+  "timedout": "",
+  "timedoutpods": ""
+}

@@ -1,0 +1,368 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 8,
+  "datatypes": "Country,City",
+  "parsetiming": 0.225,
+  "parsetimedout": false,
+  "id": "ek0htTAk04w=6:eJyNT0kOwjAMDAWxXXgDH0B8ARUkDkhU7QealkQEhbhKnEN/zDOwKW3FjcvIM/KMx9sKcj0RQoQZwRnsTSfMdgSptHW0ElUmfVBlCg6Vw3KQx+koUeop++YEJ4cG22LBERAd+rZgOY8hGKlFf+xiAnamJUHmoVGebJvRNmhrXoCGbxlwY99PRNKzPFpV8EB1VLe0/+eNg23ukj3X6qHqb6c+3rzoj7AidogITypQ/7I3HbZZBg==",
+  "kernelId": "74",
+  "processId": 148761,
+  "version": "2.6",
+  "inputstring": "population of Russia 2024",
+  "sbsallowed": false,
+  "userinfoused": {
+    "name": "TimeZone"
+  },
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CountryDataSourceInformationNotes.html",
+      "text": "Country data"
+    },
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/CityDataSourceInformationNotes.html",
+      "text": "City data"
+    }
+  ],
+  "parentId": "caa34d1f-4db4-48b6-9c31-6ef0e54e042f",
+  "requestId": "caa34d1f-4db4-48b6-9c31-6ef0e54e042f",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13ixyjxzz9d.gif",
+            "alt": "Russia | population | 2024",
+            "title": "Russia | population | 2024",
+            "width": 240,
+            "height": 33,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Russia | population | 2024"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CountryData"
+          ],
+          "datasources": [
+            "UNData"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13izj0csc2q.gif",
+            "alt": "145 million people (2023 projection) (world rank: 9th) (2024 estimate)",
+            "title": "145 million people (2023 projection) (world rank: 9th) (2024 estimate)",
+            "width": 388,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "145 million people (2023 projection) (world rank: 9th) (2024 estimate)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Result",
+      "position": 10,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Recent population history",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CountryData"
+          ],
+          "datasources": [
+            "UNData"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iyilotohb.gif",
+            "alt": "Recent population history",
+            "title": "",
+            "width": 365,
+            "height": 164,
+            "type": "TimeSeriesPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "RecentHistory:Population:CountryData",
+      "position": 200,
+      "expressiontypes": {
+        "name": "Default"
+      },
+      "states": [
+        {
+          "name": "Hide projections",
+          "input": "RecentHistory:Population:CountryData__Hide projections"
+        },
+        {
+          "name": "Log scale",
+          "input": "RecentHistory:Population:CountryData__Log scale"
+        }
+      ]
+    },
+    {
+      "title": "Long-term population history",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CountryData"
+          ],
+          "datasources": [
+            "UNData"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iymosom2w.gif",
+            "alt": "Long-term population history",
+            "title": "",
+            "width": 548,
+            "height": 223,
+            "type": "TimeSeriesPlot_1",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "LongTermHistory:Population:CountryData",
+      "position": 201,
+      "expressiontypes": {
+        "name": "Default"
+      },
+      "states": [
+        {
+          "name": "Hide projections",
+          "input": "LongTermHistory:Population:CountryData__Hide projections"
+        },
+        {
+          "name": "Log scale",
+          "input": "LongTermHistory:Population:CountryData__Log scale"
+        }
+      ]
+    },
+    {
+      "title": "Demographics",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CountryData"
+          ],
+          "datasources": [
+            "UNData",
+            "CIAFactbook"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13j00gz1ycd.gif",
+            "alt": "population | 145 million people (2023 projection) (world rank: 9th) (2024 estimate)\npopulation density | 8.84 people/km^2 (people per square kilometer) (world rank: 222nd) (2024 estimate)",
+            "title": "population | 145 million people (2023 projection) (world rank: 9th) (2024 estimate)\npopulation density | 8.84 people/km^2 (people per square kilometer) (world rank: 222nd) (2024 estimate)",
+            "width": 548,
+            "height": 106,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "population | 145 million people (2023 projection) (world rank: 9th) (2024 estimate)\npopulation density | 8.84 people/km^2 (people per square kilometer) (world rank: 222nd) (2024 estimate)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "DemographicProperties:CountryData",
+      "position": 900,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "Show rates",
+          "input": "DemographicProperties:CountryData__Show rates"
+        },
+        {
+          "name": "Show distribution",
+          "input": "DemographicProperties:CountryData__Show distribution"
+        },
+        {
+          "name": "Show non-metric",
+          "input": "DemographicProperties:CountryData__Show non-metric"
+        }
+      ]
+    },
+    {
+      "title": "Age distribution",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iydy59pp3.gif",
+            "alt": "Age distribution",
+            "title": "",
+            "width": 548,
+            "height": 469,
+            "type": "CalculateDarkFillColor",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": ""
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "AgeDistributionPyramidGraphic:AgeDistributionData",
+      "position": 901,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Largest cities",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "CityData",
+            "CountryData"
+          ],
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iym0ak9ow.gif",
+            "alt": "city | population\nMoscow, Central | 13.01 million people\nSaint Petersburg, Admiralteysky | 5.602 million people\nNovosibirsk | 1.634 million people\nYekaterinburg | 1.344 million people\nNizhny Novgorod | 1.213 million people\n(2006, 2010, 2015, 2016, 2017, 2018, 2021, 2023, and 2024 estimates)",
+            "title": "city | population\nMoscow, Central | 13.01 million people\nSaint Petersburg, Admiralteysky | 5.602 million people\nNovosibirsk | 1.634 million people\nYekaterinburg | 1.344 million people\nNizhny Novgorod | 1.213 million people\n(2006, 2010, 2015, 2016, 2017, 2018, 2021, 2023, and 2024 estimates)",
+            "width": 392,
+            "height": 221,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "city | population\nMoscow, Central | 13.01 million people\nSaint Petersburg, Admiralteysky | 5.602 million people\nNovosibirsk | 1.634 million people\nYekaterinburg | 1.344 million people\nNizhny Novgorod | 1.213 million people\n(2006, 2010, 2015, 2016, 2017, 2018, 2021, 2023, and 2024 estimates)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "LargestCities:CountryData",
+      "position": 1050,
+      "expressiontypes": {
+        "name": "Grid"
+      },
+      "states": [
+        {
+          "name": "More",
+          "input": "LargestCities:CountryData__More"
+        }
+      ]
+    },
+    {
+      "title": "Comparisons",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iy7jevnwl.gif",
+            "alt": " ≈ ( 0.019 ≈ 1/54 ) × world population ( 7.795 billion people )",
+            "title": " ≈ ( 0.019 ≈ 1/54 ) × world population ( 7.795 billion people )",
+            "width": 358,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ ( 0.019 ≈ 1/54 ) × world population ( 7.795 billion people )"
+        },
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iyd9le008.gif",
+            "alt": " ≈ 0.69 × current population of Brazil ( 209.3 million people )",
+            "title": " ≈ 0.69 × current population of Brazil ( 209.3 million people )",
+            "width": 349,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ 0.69 × current population of Brazil ( 209.3 million people )"
+        },
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public5c.wolframalpha.com/files/GIF_13iyhury41t.gif",
+            "alt": " ≈ 1.4 × current population of Philippines ( 104.9 million people )",
+            "title": " ≈ 1.4 × current population of Philippines ( 104.9 million people )",
+            "width": 374,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ 1.4 × current population of Philippines ( 104.9 million people )"
+        }
+      ],
+      "numsubpods": 3,
+      "error": false,
+      "scanner": "Unit",
+      "id": "ComparisonAsPersonCount",
+      "position": 2210.001,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "timing": 3.201,
+  "timedout": "",
+  "timedoutpods": ""
+}

@@ -1,0 +1,227 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 5,
+  "datatypes": "Chemical",
+  "parsetiming": 0.56,
+  "parsetimedout": false,
+  "id": "RHQ1gbJw/yM=6:eJxTTMoPSmNkYGAoZgESHvk5KWlMIJ4ekHBOzEkuzUksSQ1ILCpOTXDOzytJzStJgAsjWC6JJYlpzCB9bEDCNa8ks6QymANkREZqbmZyYk4wD5ATXJqTVlqUmeyYnJmSxgCz0yezuASiF6QhoCi/ILUIqFsASTdckBMo6Jufk1jkm1hcjGoEAMonNr4=",
+  "kernelId": "79",
+  "processId": 176924,
+  "version": "2.6",
+  "inputstring": "molar mass of H2SO4",
+  "sbsallowed": false,
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/ChemicalDataSourceInformationNotes.html",
+      "text": "Chemical data"
+    }
+  ],
+  "parentId": "c94a3062-03bf-47cf-a91e-3b508c73f5be",
+  "requestId": "c94a3062-03bf-47cf-a91e-3b508c73f5be",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1bqavkxh.gif",
+            "alt": "sulfuric acid | molar mass",
+            "title": "sulfuric acid | molar mass",
+            "width": 218,
+            "height": 33,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "sulfuric acid | molar mass"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    },
+    {
+      "title": "Result",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "ChemicalData"
+          ],
+          "datasources": [
+            "PubChem"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1l2vrynw.gif",
+            "alt": "98.07 g/mol (grams per mole)",
+            "title": "98.07 g/mol (grams per mole)",
+            "width": 194,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "98.07 g/mol (grams per mole)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Result",
+      "position": 100,
+      "primary": true,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Unit conversion",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1kbjdxq7.gif",
+            "alt": "0.09807 kg/mol (kilograms per mole)",
+            "title": "0.09807 kg/mol (kilograms per mole)",
+            "width": 240,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "0.09807 kg/mol (kilograms per mole)"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Unit",
+      "id": "UnitConversion",
+      "position": 2200,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Comparisons as molar mass",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1pkithp4.gif",
+            "alt": " ≈ ( 0.14 ≈ 1/7 ) × molar mass of fullerene ( 720.642 g/mol )",
+            "title": " ≈ ( 0.14 ≈ 1/7 ) × molar mass of fullerene ( 720.642 g/mol )",
+            "width": 361,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ ( 0.14 ≈ 1/7 ) × molar mass of fullerene ( 720.642 g/mol )"
+        },
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1u9nlpnb.gif",
+            "alt": " ≈ 0.51 × molar mass of caffeine ( 194.191 g/mol )",
+            "title": " ≈ 0.51 × molar mass of caffeine ( 194.191 g/mol )",
+            "width": 298,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ 0.51 × molar mass of caffeine ( 194.191 g/mol )"
+        },
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j1yy3pjhv.gif",
+            "alt": " ≈ 1.7 × molar mass of sodium chloride ( 58.443 g/mol )",
+            "title": " ≈ 1.7 × molar mass of sodium chloride ( 58.443 g/mol )",
+            "width": 332,
+            "height": 22,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": " ≈ 1.7 × molar mass of sodium chloride ( 58.443 g/mol )"
+        }
+      ],
+      "numsubpods": 3,
+      "error": false,
+      "scanner": "Unit",
+      "id": "ComparisonAsMolarMass",
+      "position": 2210.001,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Corresponding quantities",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j24kbqasv.gif",
+            "alt": "Mass of a molecule m from m = M/N_A:\n | 1.6 × 10^-22 grams\n | 1.6 × 10^-25 kg (kilograms)\n | 98 u (unified atomic mass units)\n | 98 Da (daltons)",
+            "title": "Mass of a molecule m from m = M/N_A:\n | 1.6 × 10^-22 grams\n | 1.6 × 10^-25 kg (kilograms)\n | 98 u (unified atomic mass units)\n | 98 Da (daltons)",
+            "width": 257,
+            "height": 113,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Mass of a molecule m from m = M/N_A:\n | 1.6 × 10^-22 grams\n | 1.6 × 10^-25 kg (kilograms)\n | 98 u (unified atomic mass units)\n | 98 Da (daltons)"
+        },
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13j29bhuhms.gif",
+            "alt": "Relative molecular mass M_r from M_r = M_u/M:\n | 98",
+            "title": "Relative molecular mass M_r from M_r = M_u/M:\n | 98",
+            "width": 303,
+            "height": 42,
+            "type": "Default",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "Relative molecular mass M_r from M_r = M_u/M:\n | 98"
+        }
+      ],
+      "numsubpods": 2,
+      "error": false,
+      "scanner": "Unit",
+      "id": "CorrespondingQuantity",
+      "position": 2280,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    }
+  ],
+  "timing": 2.076,
+  "timedout": "",
+  "timedoutpods": ""
+}

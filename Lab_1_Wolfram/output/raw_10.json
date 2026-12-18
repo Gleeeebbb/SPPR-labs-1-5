@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "error": false,
+  "numpods": 2,
+  "datatypes": "Translation",
+  "parsetiming": 0.214,
+  "parsetimedout": false,
+  "id": "GUV7Om1Grc0=6:eJxTTMoPSmNkYGAoZgESHvk5KWnMIB4bkHDNK8ksqQzmBjJDihLzinMSSzLz8yDyINU+mcUlwexghek5mcUZwaxAdkZqTk4+WDSotLg4MzEvjQFZPQB/uxm6",
+  "kernelId": "63",
+  "processId": 157349,
+  "version": "2.6",
+  "inputstring": "translate hello to Russian",
+  "sbsallowed": false,
+  "parentId": "ca38c62c-2686-4a11-95e5-a45706b60e0b",
+  "requestId": "ca38c62c-2686-4a11-95e5-a45706b60e0b",
+  "pods": [
+    {
+      "title": "Input interpretation",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jji2o8r7b.gif",
+            "alt": "translate | hello | to Russian",
+            "title": "translate | hello | to Russian",
+            "width": 252,
+            "height": 37,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "translate | hello | to Russian"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Identity",
+      "id": "Input",
+      "position": 1,
+      "expressiontypes": {
+        "name": "Default"
+      }
+    },
+    {
+      "title": "Results",
+      "subpods": [
+        {
+          "title": "",
+          "subpodindex": 1,
+          "microsources": [
+            "TranslationData"
+          ],
+          "img": {
+            "src": "https://public6.wolframalpha.com/files/GIF_13jjp99s064.gif",
+            "alt": "(noun) привет | приветствие\nЗдравствуйте",
+            "title": "(noun) привет | приветствие\nЗдравствуйте",
+            "width": 221,
+            "height": 49,
+            "type": "Grid",
+            "themes": "1,2,3,4,5,6,7,8,9,10,11,12",
+            "colorinvertable": true,
+            "contenttype": "image/gif"
+          },
+          "plaintext": "(noun) привет | приветствие\nЗдравствуйте"
+        }
+      ],
+      "numsubpods": 1,
+      "error": false,
+      "scanner": "Data",
+      "id": "Result",
+      "position": 200,
+      "expressiontypes": {
+        "name": "Grid"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "type": "SubCategory",
+      "word": "hello",
+      "template": "Assuming ${desc1}. Use ${desc2} instead",
+      "count": 5,
+      "values": [
+        {
+          "name": "{English, hello, Russian}",
+          "desc": "translation to Russian",
+          "input": "%2ADPClash.TranslationE.hello-_%2A%2AEnglish.hello.Russian--"
+        },
+        {
+          "name": "{French, hello, Russian}",
+          "desc": "translation from French to Russian",
+          "input": "%2ADPClash.TranslationE.hello-_%2A%2AFrench.hello.Russian--"
+        },
+        {
+          "name": "{Malay, hello, Russian}",
+          "desc": "translation from Malay to Russian",
+          "input": "%2ADPClash.TranslationE.hello-_%2A%2AMalay.hello.Russian--"
+        },
+        {
+          "name": "{Ilocano, hello, Russian}",
+          "desc": "translation from Iloko to Russian",
+          "input": "%2ADPClash.TranslationE.hello-_%2A%2AIlocano.hello.Russian--"
+        },
+        {
+          "name": "{FulfuldeAdamawa, hello, Russian}",
+          "desc": "translation from Adamawa Fulfulde to Russian",
+          "input": "%2ADPClash.TranslationE.hello-_%2A%2AFulfuldeAdamawa.hello.Russian--"
+        }
+      ]
+    }
+  ],
+  "timing": 0.718,
+  "timedout": "",
+  "timedoutpods": "",
+  "sources": [
+    {
+      "url": "https://www6b3.wolframalpha.com/sources/TranslationDataSourceInformationNotes.html",
+      "text": "Translation data"
+    }
+  ]
+}
